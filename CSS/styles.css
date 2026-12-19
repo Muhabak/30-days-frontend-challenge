@@ -1,10 +1,17 @@
 body{
     background-color: #f4f7fb;
+    font-family: 'Lato', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    line-height: 1;
+    letter-spacing: 0cqb;
+    
 }
 
 h1,h2,h3{
     color: #0b2a6b;
     text-align: center;
+    text-transform: capitalize;
 }
 
 a{
@@ -71,4 +78,28 @@ table{
     border-radius: 10px;
     background-color: white;
     margin: 30px;
+}
+
+.bio{
+    background-color: #C4FFB2;
+
+}
+.goals, .card{
+    background-color: #FF6663;
+}
+
+.skill{
+    background-color: #3F88C5;
+    background-image:url('../day-12/bg.jpg') ;
+    color: white;
+}
+#video{
+    background-color: #44BBA4;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#foot{
+    background-color: #393E41;
 }
