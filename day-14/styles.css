@@ -1,0 +1,36 @@
+.card{
+    box-sizing: border-box;
+    background-color: #00ffff;
+    margin: 40px auto;
+    width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #c5c5c5;
+    position: relative;
+}
+
+.card img{
+    display: block;
+    border-radius: 50%;
+    width: 100%;
+}
+
+.badge{
+    position: relative;
+    background-color: blue;
+    top: 10px;
+    right: 10px;
+    
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#foot{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
