@@ -1,0 +1,122 @@
+body{
+    background-color: #f4f7fb;
+    font-family: 'Lato', sans-serif;
+    font-weight: 900;
+    font-size: 1rem;
+    line-height: 1;
+    letter-spacing: 0cqb;
+    
+}
+:root{
+    --primary:#1758b7;
+    --accent:#ffd52e;
+    --text:#1a1a1a;
+}
+
+h1,h2,h3{
+    color: #0b2a6b;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+a{
+    color: green;
+}
+
+a:hover{
+    color: aqua;
+}
+
+p,li{
+    line-height: 1.8;
+}
+
+#top{
+    background-color: rgb(240, 255, 254);
+}
+img{
+    display: block;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+figcaption{
+    color: #0b2a6b;
+    margin: 10px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #f2f2f2;
+
+}
+.card{
+    background-color: white;
+    border-radius: 15px;
+    margin: 20px;
+}
+label{
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+input,textarea{
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+input:focus,textarea:focus{
+    border: 2px solid green;
+}
+
+button{
+    color:white ;
+    background-color:var(--primary);
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 12px 24px;
+    transition: background-color 0.3s ease, transform 0.3s ease ;
+}
+
+.button:hover{
+    background-color: #0b2a6b;
+    transform: translateY(-2px);
+}
+
+.button:focus-visible{
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+table{ 
+    border-radius: 10px;
+    background-color: white;
+    margin: 30px;
+}
+
+.bio{
+    background-color: #C4FFB2;
+    box-sizing: border-box;
+
+}
+.goals, .card{
+    background-color: #FF6663;
+}
+
+.skill{
+    background-color: #3F88C5;
+    background-image:url('../day-12/bg.jpg') ;
+    color: white;
+}
+#video{
+    background-color: #44BBA4;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#foot{
+    background-color: #393E41;
+}
