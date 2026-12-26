@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 19 challenge</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+   <header class="heado">
+   <h1>Ade's Kitchen</h1>
+   <p class="motto"><b>Fresh</b>,<i>tasty</i> <strong>food</strong> made <em>everyday in jos</em></p>
+  </header>
+  
+  <hr>
+  <nav class="navbar">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#Tips-on-how-to-order">How to order</a></li>
+      <li><a href="#Things-you-should-know">What you should know</a></li>
+      <li><a href="#Menu">Menu</a></li>
+      <li><a href="#Order-Section">Place your order</a></li>
+      <li><a href="#Contact-Us">Our social handles</a></li>
+    </ul>
+  </nav>
+  
+  <hr>
+  <main>
+   <section  id="about">
+     <!--About section-->
+    <h2>About Ade's Kitchen</h2>
+    <p>We are the best when it comes to fast<br>reliable food in Jos</p>
+    <p>You will love it</p>
+  
+  
+    <!--Why people love us section-->
+    <h3>Why people love us</h3>
+    <ul class="love">
+      <li>Fresh ingredients</li>
+      <li>Fast delivery</li>
+      <li>Affordable Prices</li>
+      <li>Customers satisfaction</li>
+    </ul>
+    
+    <!--How to order section-->
+    <h3 id="Tips-on-how-to-order">How to order</h3>
+     <ol class="love">
+       <li>Choose your food</li>
+       <li>Fill the order form</li>
+       <li>Submit</li>
+       <li>Await your delivery</li>
+     </ol>
+     
+     <!--Words to know section-->
+     <h3 id="Things-you-should-know">What you should know</h3>
+      <dl class="describe">
+        <dt>Menu</dt>
+        <dd>List of food we sell</dd>
+        <dt>Order</dt>
+        <dd>What a customer wants to buy</dd>
+        <dt>Delivery</dt>
+        <dd>Bringing food to your home</dd>
+      </dl>
+   </section>
+   
+   <hr>
+   <section id="menu" class="services">
+    <h2>Our Menu</h2>
+    <p>Our dishes are</p>
+
+    <div class="service-grid">
+        <div class="service-card">
+            <img src="../images/jollofrice.jpeg" alt="Jollof Rice" >
+            <h3>Jollof Rice</h3>
+            <p>Smoky, rich and full of flavor</p>
+            <p class="price">#2500</p>
+            <a href="#Order-Section" class="btn-small">Order Now</a>
+        </div>
+
+        <div class="service-card">
+            <img src="../images/friedrice.jpeg" alt="Fried Rice" >
+            <h3>Fried Rice</h3>
+            <p>Colourful, tasty friedrice</p>
+            <p class="price">#3000</p>
+            <a href="#Order-Section" class="btn-small">Order Now</a>
+        </div>
+
+        <div class="service-card">
+            <img src="../images/egusi.jpeg" alt="Egusi Soup" >
+            <h3>Egusi Soup</h3>
+            <p>Thick Egusi soup with assorted meat.</p>
+            <p class="price">#3500</p>
+            <a href="#Order-Section" class="btn-small">Order Now</a>
+        </div>
+    </div>
+    
+   </section>
+   
+   <hr>
+   <section id="Order-Section">
+    <!--Section for placing order-->
+    <h2 >Order Your Food</h2>
+    <form action="submit" method="post">
+     <fieldset>
+     <legend>Enter your details</legend>
+     
+     <label for="Custome's name">Customer's name</label>
+     <input type="text" name="Customer's name" id="Customer's name" placeholder="Enter your Full name" required><br><br>
+     
+     <label for="email">Email</label>
+     <input type="email" name="email" id="email" placeholder="Enter your email" required><br><br>
+     
+     <label for="password">Password</label>
+     <input type="password" name="password" id="password" placeholder="Enter your password" required><br><br>
+     
+     <label for="no of plates">No of plates</label>
+     <input type="number" name="no of plates" id="no of plates" placeholder="How many plates do you want" required><br><br>
+     
+     <label for="Food">Choose Your Order</label>
+     <select name="Food" id="Food" required>
+       <option value="Jollof rice">Jollof Rice</option>
+       <option value="Fried Rice">Fried Rice</option>
+       <option value="Egusi soup Semo">Egusi soup+ Semo</option>
+     </select><br><br>
+     
+     <label for="Address">Delivery Address</label>
+     <textarea id="Adress" rows="4"  placeholder="Enter Address"></textarea><br><br>
+     
+     <button type="submit">Place My Order</button>
+     </fieldset>
+    </form>
+   </section>
+  </main>
+  <hr>
+  <footer id="Contact-Us">
+    © Copyright 2026 Ade's kitchen<br><br>
+    
+    <a href="https://www.instagram.com/adeskitchen" target="_blank">Follow us on Instagram</a><br><br>
+    
+    <a href="https://x.com/AbubakarM40117">Follow us on X</a><br><br>
+    
+    <a href="mailto:adeskitchen@gmail.com">Email us</a><br><br>
+    
+    <a href="tel:08030000000">Contact us on tel</a>
+  </footer> 
+</body>
+</html>
