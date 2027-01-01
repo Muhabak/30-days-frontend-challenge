@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-26: Mini-project</title>
+    <meta name="author" content="Abubakar Muhammed">
+    <meta name="description" content="A Mini-project on interactive page">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <h1>This app is a tip and bill splitter</h1>
+    <p>Fill the form providing the bill amount, tip and number of people.</p>
+    <p>The app then shows the tip, total and calculates each person's share.</p>
+    <p>Typing invalid number or leaving an empty box calculates nothing.</p>
+    <p>Tip is entered as a percentage</p>
+    <p>Bill Amount is entered as an amount</p>
+    <form id="tipForm">
+        <fieldset>
+            <legend>Tips and Bills Splitter.</legend>
+            <p>
+            <label for="billAmount">Bill Amount:</label><br>
+            <input type="number" name="billAmount" id="billAmount">
+            </p>
+            <p>
+            <label for="tipPercent">Tip (%):</label><br>
+            <input type="number" name="tipPercent" id="tipPercent">
+            </p><p>
+            <label for="numPeople">Number of people:</label><br>
+            <input type="number" name="numPeople" id="numPeople">
+            </p>
+            <button type="submit">Calculate</button>
+        </fieldset>
+    </form>
+    <p id="result"></p>
+<script src="JS/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
